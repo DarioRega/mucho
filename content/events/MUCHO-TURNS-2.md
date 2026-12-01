@@ -12,6 +12,6 @@ description: |-
 
   Venez tôt, partez tard. Les 2 ans de Mucho, ça ne se rate pas.
 imgSrc: /MUCHO_2ANS_instagram.jpg
-active: true
+active: false
 ---
 
